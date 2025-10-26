@@ -1,8 +1,8 @@
 [alias]
-  co = pago
-  ci = confirmar
-  st = estado
-  br = rama
-  hist = log --pretty=formato:'%h %ad | %s%d [%an]' --graph --date=short
-  tipo = archivo-gato -t
-  volcar = archivo-gato -p
+  co = checkout
+  ci = commit
+  st = status
+  br = branch
+  hist = log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short
+  type = cat-file -t
+  dump = cat-file -p
