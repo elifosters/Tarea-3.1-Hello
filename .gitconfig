@@ -1,0 +1,8 @@
+[alias]
+  co = pago
+  ci = confirmar
+  st = estado
+  br = rama
+  hist = log --pretty=formato:'%h %ad | %s%d [%an]' --graph --date=short
+  tipo = archivo-gato -t
+  volcar = archivo-gato -p
